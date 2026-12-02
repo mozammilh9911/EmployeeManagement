@@ -1,0 +1,452 @@
+
+.employees-page {
+  min-height: 100vh;
+  padding: 34px;
+  color: #f4f6ff;
+  animation: employeePageEnter 0.45s ease;
+}
+
+@keyframes employeePageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.employees-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.employees-eyebrow {
+  color: #8b9dff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.employees-header h1 {
+  margin: 9px 0 7px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 700;
+  letter-spacing: -1.4px;
+}
+
+.employees-header p {
+  margin: 0;
+  color: #8996b2;
+  font-size: 14px;
+}
+
+.employee-add-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 19px;
+  border: 0;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(120deg, #6385ff, #9b72ff);
+  box-shadow: 0 8px 25px rgba(99, 133, 255, 0.22);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.employee-add-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(99, 133, 255, 0.35);
+}
+
+.employee-summary {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  width: fit-content;
+  min-width: 230px;
+  padding: 20px 24px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(125, 145, 255, 0.15);
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    rgba(99, 133, 255, 0.12),
+    rgba(155, 114, 255, 0.06)
+  );
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.employee-summary-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(132, 154, 255, 0.2);
+  border-radius: 13px;
+  color: #9bb0ff;
+  background: rgba(99, 133, 255, 0.13);
+}
+
+.employee-summary span {
+  color: #9ba8c3;
+  font-size: 12px;
+}
+
+.employee-summary h2 {
+  margin: 4px 0 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 27px;
+}
+
+.employees-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.employee-search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex: 1;
+  min-width: 180px;
+  height: 48px;
+  padding: 0 15px;
+  border: 1px solid rgba(133, 150, 190, 0.15);
+  border-radius: 12px;
+  color: #8190b0;
+  background: rgba(18, 26, 45, 0.75);
+  transition: border-color 0.2s ease;
+}
+
+.employee-search:focus-within {
+  border-color: rgba(99, 133, 255, 0.65);
+}
+
+.employee-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  color: #f4f6ff;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.employee-search input::placeholder {
+  color: #687792;
+}
+
+.employee-search button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  color: #91a0bf;
+  background: transparent;
+  cursor: pointer;
+}
+
+.employees-toolbar select {
+  height: 48px;
+  min-width: 165px;
+  padding: 0 14px;
+  border: 1px solid rgba(133, 150, 190, 0.15);
+  border-radius: 12px;
+  outline: none;
+  color: #cbd5ee;
+  background: #141d32;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.employees-toolbar select option {
+  color: #f4f6ff;
+  background: #141d32;
+}
+
+.employee-refresh-button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(133, 150, 190, 0.15);
+  border-radius: 12px;
+  color: #aabaff;
+  background: rgba(18, 26, 45, 0.75);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.employee-refresh-button:hover {
+  border-color: #6385ff;
+  background: rgba(99, 133, 255, 0.12);
+}
+
+.employee-refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.employees-table-card {
+  overflow: hidden;
+  border: 1px solid rgba(133, 150, 190, 0.14);
+  border-radius: 18px;
+  background: rgba(16, 23, 41, 0.78);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.15);
+}
+
+.employees-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 25px;
+  border-bottom: 1px solid rgba(133, 150, 190, 0.12);
+}
+
+.employees-table-heading h3 {
+  margin: 0 0 6px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 17px;
+}
+
+.employees-table-heading p {
+  margin: 0;
+  color: #8290aa;
+  font-size: 12px;
+}
+
+.employees-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employees-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employees-table th {
+  padding: 16px 20px;
+  color: #71819f;
+  background: rgba(10, 15, 29, 0.45);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.employees-table td {
+  padding: 17px 20px;
+  border-top: 1px solid rgba(133, 150, 190, 0.09);
+  color: #c4cde0;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.employees-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.employees-table tbody tr:hover {
+  background: rgba(99, 133, 255, 0.055);
+}
+
+.employee-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.employee-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(132, 154, 255, 0.25);
+  border-radius: 12px;
+  color: #c3d0ff;
+  background: linear-gradient(
+    135deg,
+    rgba(99, 133, 255, 0.28),
+    rgba(155, 114, 255, 0.2)
+  );
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.employee-name-cell strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #f1f4ff;
+  font-size: 12px;
+}
+
+.employee-name-cell span {
+  color: #6e7e9b;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+.employee-email,
+.employee-department,
+.employee-salary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.employee-email svg {
+  color: #829bff;
+}
+
+.employee-department svg {
+  color: #b18aff;
+}
+
+.employee-salary {
+  color: #8ce0c2;
+  font-weight: 700;
+}
+
+.employee-salary svg {
+  color: #55cfa8;
+}
+
+.employee-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.employee-actions button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(133, 150, 190, 0.12);
+  border-radius: 9px;
+  color: #9aabcc;
+  background: rgba(255, 255, 255, 0.025);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.employee-actions button:hover {
+  border-color: rgba(99, 133, 255, 0.55);
+  color: #aebeff;
+  background: rgba(99, 133, 255, 0.12);
+}
+
+.employee-actions .employee-delete-action:hover {
+  border-color: rgba(248, 113, 113, 0.45);
+  color: #ff9999;
+  background: rgba(248, 113, 113, 0.1);
+}
+
+.employee-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.employees-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  gap: 12px;
+  padding: 25px;
+  color: #8797b5;
+  text-align: center;
+}
+
+.employees-state h3 {
+  margin: 0;
+  color: #e8edff;
+  font-size: 16px;
+}
+
+.employees-state p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.employees-state button {
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 9px;
+  color: white;
+  background: linear-gradient(120deg, #6385ff, #9b72ff);
+  cursor: pointer;
+}
+
+.employee-error p {
+  color: #fca5a5;
+}
+
+.employee-loader {
+  animation: employeeSpin 1s linear infinite;
+}
+
+@keyframes employeeSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .employees-page {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .employees-page {
+    padding: 22px 14px;
+  }
+
+  .employees-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .employee-add-button {
+    width: 100%;
+  }
+
+  .employees-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .employee-search {
+    flex-basis: 100%;
+  }
+
+  .employees-toolbar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .employees-table-heading {
+    padding: 19px;
+  }
+}

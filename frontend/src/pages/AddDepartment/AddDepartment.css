@@ -1,0 +1,418 @@
+
+.add-department-page {
+  width: 100%;
+  min-height: 100%;
+  color: var(--text-primary);
+  animation: addDepartmentFadeIn 0.4s ease;
+}
+
+@keyframes addDepartmentFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+
+.add-department-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.add-department-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  color: var(--accent-cyan);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.add-department-header h1 {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -1.3px;
+}
+
+.add-department-header h1 span {
+  color: var(--accent-blue);
+}
+
+.add-department-header p {
+  margin: 9px 0 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.add-department-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 0 16px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.25s ease;
+  white-space: nowrap;
+}
+
+.add-department-back-btn:hover {
+  border-color: rgba(99, 133, 255, 0.5);
+  background: rgba(99, 133, 255, 0.09);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+/* Main Layout */
+
+.add-department-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(250px, 0.8fr);
+  gap: 22px;
+  align-items: start;
+}
+
+/* Form Card */
+
+.add-department-form-card,
+.add-department-info-card {
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(19, 26, 46, 0.94),
+    rgba(13, 19, 35, 0.96)
+  );
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.16);
+}
+
+.add-department-form-card {
+  padding: 28px;
+}
+
+.add-department-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 24px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.add-department-heading-icon,
+.add-department-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #8da5ff;
+  background: rgba(99, 133, 255, 0.13);
+  border: 1px solid rgba(99, 133, 255, 0.2);
+}
+
+.add-department-heading-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+}
+
+.add-department-card-heading h2 {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.add-department-card-heading p {
+  margin: 6px 0 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+/* Fields */
+
+.add-department-field {
+  margin-bottom: 23px;
+}
+
+.add-department-field label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.add-department-field label span {
+  color: #ff7185;
+}
+
+.add-department-field input,
+.add-department-field textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 11px;
+  outline: none;
+  background: rgba(7, 12, 25, 0.62);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-department-field input {
+  height: 48px;
+  padding: 0 15px;
+}
+
+.add-department-field textarea {
+  min-height: 125px;
+  padding: 14px 15px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.add-department-field input::placeholder,
+.add-department-field textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.add-department-field input:focus,
+.add-department-field textarea:focus {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(99, 133, 255, 0.12);
+}
+
+.add-department-field .field-error {
+  border-color: #f16f83;
+}
+
+.add-department-field-error {
+  display: block;
+  margin-top: 8px;
+  color: #ff8293;
+  font-size: 12px;
+}
+
+.add-department-character-count {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 11px;
+  text-align: right;
+}
+
+/* API Error */
+
+.add-department-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 22px;
+  padding: 13px 15px;
+  border: 1px solid rgba(241, 111, 131, 0.25);
+  border-radius: 10px;
+  background: rgba(241, 111, 131, 0.08);
+  color: #ff9aa8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Actions */
+
+.add-department-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 10px;
+  margin-top: 8px;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.add-department-cancel-btn,
+.add-department-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 45px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.add-department-cancel-btn {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text-secondary);
+}
+
+.add-department-cancel-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.add-department-submit-btn {
+  border: 1px solid rgba(120, 145, 255, 0.4);
+  background: linear-gradient(120deg, #5278f5, #8763e8);
+  color: #fff;
+  box-shadow: 0 7px 20px rgba(99, 112, 240, 0.2);
+}
+
+.add-department-submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(99, 112, 240, 0.3);
+}
+
+.add-department-cancel-btn:disabled,
+.add-department-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.add-department-spinner {
+  width: 15px;
+  height: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: addDepartmentSpin 0.7s linear infinite;
+}
+
+@keyframes addDepartmentSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Information Card */
+
+.add-department-info-card {
+  position: relative;
+  overflow: hidden;
+  padding: 27px 24px;
+}
+
+.add-department-info-card::before {
+  position: absolute;
+  top: -75px;
+  right: -65px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: rgba(99, 133, 255, 0.1);
+  filter: blur(45px);
+  content: '';
+  pointer-events: none;
+}
+
+.add-department-info-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 21px;
+  border-radius: 14px;
+}
+
+.add-department-info-card h3 {
+  position: relative;
+  margin: 0 0 11px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.add-department-info-card > p {
+  position: relative;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.add-department-info-divider {
+  height: 1px;
+  margin: 23px 0;
+  background: rgba(148, 163, 184, 0.14);
+}
+
+.add-department-info-point {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.add-department-info-point:last-child {
+  margin-bottom: 0;
+}
+
+.add-department-info-point svg {
+  flex-shrink: 0;
+  color: var(--accent-cyan);
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .add-department-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .add-department-info-card {
+    display: none;
+  }
+}
+
+@media (max-width: 650px) {
+  .add-department-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .add-department-back-btn {
+    width: 100%;
+  }
+
+  .add-department-form-card {
+    padding: 20px 16px;
+  }
+
+  .add-department-card-heading h2 {
+    font-size: 17px;
+  }
+
+  .add-department-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .add-department-cancel-btn,
+  .add-department-submit-btn {
+    width: 100%;
+  }
+}

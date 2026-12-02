@@ -1,0 +1,370 @@
+
+.view-employee-page {
+  min-height: 100vh;
+  padding: 30px 6%;
+  background:
+    radial-gradient(ellipse at 12% 15%, rgba(99, 133, 255, 0.13), transparent 35%),
+    radial-gradient(ellipse at 88% 75%, rgba(155, 114, 255, 0.10), transparent 35%),
+    var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.view-employee-topbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.view-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.view-back-link:hover {
+  color: var(--accent-blue);
+}
+
+.view-secure-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.view-secure-label svg {
+  color: var(--accent-cyan);
+}
+
+.view-employee-content {
+  max-width: 1100px;
+  margin: 65px auto 50px;
+}
+
+.view-employee-heading {
+  margin-bottom: 30px;
+}
+
+.view-eyebrow {
+  color: var(--accent-cyan);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.view-employee-heading h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(32px, 5vw, 45px);
+  letter-spacing: -1.5px;
+  margin: 13px 0 8px;
+}
+
+.view-employee-heading p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 0;
+}
+
+.view-profile-card {
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 22px;
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.24);
+}
+
+.view-profile-banner {
+  min-height: 190px;
+  padding: 35px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(155, 114, 255, 0.25), transparent 30%),
+    linear-gradient(120deg, rgba(99, 133, 255, 0.17), rgba(155, 114, 255, 0.09));
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.view-profile-avatar {
+  width: 92px;
+  height: 92px;
+  flex-shrink: 0;
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+  background: var(--gradient-primary);
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  box-shadow: 0 12px 35px rgba(99, 133, 255, 0.25);
+}
+
+.view-profile-identity {
+  min-width: 0;
+}
+
+.view-profile-identity > span {
+  color: var(--accent-cyan);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.view-profile-identity h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 27px;
+  margin: 8px 0 5px;
+  overflow-wrap: anywhere;
+}
+
+.view-profile-identity p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin: 0;
+}
+
+.view-edit-button {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 17px;
+  border-radius: 10px;
+  background: var(--gradient-primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.view-edit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(99, 133, 255, 0.25);
+}
+
+.view-profile-body {
+  padding: 35px;
+}
+
+.view-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.view-section-heading > div:first-child > span {
+  color: var(--accent-cyan);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.view-section-heading h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 21px;
+  margin: 8px 0 0;
+}
+
+.view-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 30px;
+  background: rgba(16, 185, 129, 0.07);
+  color: #6ee7b7;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.view-status span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.7);
+}
+
+.view-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.view-detail-item {
+  min-width: 0;
+  min-height: 92px;
+  padding: 19px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 13px;
+  background: rgba(8, 11, 22, 0.32);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.view-detail-item:hover {
+  border-color: rgba(99, 133, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.view-detail-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(99, 133, 255, 0.12);
+  color: var(--accent-blue);
+}
+
+.view-detail-item > div:last-child {
+  min-width: 0;
+}
+
+.view-detail-item span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.view-detail-item strong {
+  display: block;
+  color: var(--text-primary);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.view-salary-detail {
+  grid-column: 1 / -1;
+}
+
+.view-salary-detail .view-detail-icon {
+  background: rgba(75, 216, 232, 0.1);
+  color: var(--accent-cyan);
+}
+
+.view-salary-detail strong {
+  color: var(--accent-cyan);
+  font-size: 19px;
+}
+
+.view-profile-footer {
+  min-height: 57px;
+  padding: 15px 35px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.view-profile-footer svg {
+  color: var(--accent-cyan);
+  flex-shrink: 0;
+}
+
+.view-employee-state {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+}
+
+.view-loader {
+  animation: view-spin 1s linear infinite;
+}
+
+@keyframes view-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.view-error {
+  color: #ff8c9b;
+}
+
+@media (max-width: 700px) {
+  .view-employee-page {
+    padding: 22px 17px;
+  }
+
+  .view-employee-content {
+    margin-top: 40px;
+  }
+
+  .view-profile-banner {
+    padding: 25px 20px;
+    flex-wrap: wrap;
+    gap: 17px;
+  }
+
+  .view-profile-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 20px;
+    font-size: 23px;
+  }
+
+  .view-profile-identity h2 {
+    font-size: 22px;
+  }
+
+  .view-edit-button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .view-profile-body {
+    padding: 25px 20px;
+  }
+
+  .view-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .view-salary-detail {
+    grid-column: auto;
+  }
+
+  .view-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .view-profile-footer {
+    padding: 15px 20px;
+    line-height: 1.6;
+  }
+
+  .view-secure-label {
+    display: none;
+  }
+}
